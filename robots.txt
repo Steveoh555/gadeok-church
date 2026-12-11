@@ -22,6 +22,7 @@ Allow: /assets/logo.png
 Allow: /assets/favicon.png
 Allow: /assets/og-image.png
 Allow: /sitemap.xml
+Allow: /rss.xml
 Allow: /google*.html
 Allow: /naver*.html
 Disallow: /
