@@ -7,7 +7,14 @@
   <atom:link href="https://xn--o39ayyc6kl44b.kr/rss.xml" rel="self" type="application/rss+xml"/>
   <description>1905년 부산 가덕도에 세워진 가덕교회의 주일 설교 영상과 말씀입니다.</description>
   <language>ko</language>
-  <lastBuildDate>Sun, 06 Dec 2026 11:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 11:00:00 +0900</lastBuildDate>
+  <item>
+   <title>가덕교회 2026년 12월 13일 주일 설교 · 에베소서6:19~24</title>
+   <link>https://xn--o39ayyc6kl44b.kr/sermons.html?date=20261213</link>
+   <guid isPermaLink="true">https://xn--o39ayyc6kl44b.kr/sermons.html?date=20261213</guid>
+   <pubDate>Sun, 13 Dec 2026 11:00:00 +0900</pubDate>
+   <description>중고등부주일학교보고예배주일. 「일꾼은 두가지를 말하는데 복음의 비밀을 말하는걸 당연히 할 말이라고 고백하고 주님을 변함없이 사랑하자라고 권면합니다」 예배 영상: 오전예배, 오후예배, 주일학교예배.</description>
+  </item>
   <item>
    <title>가덕교회 2026년 12월 6일 주일 설교 · 에베소서6:10~20</title>
    <link>https://xn--o39ayyc6kl44b.kr/sermons.html?date=20261206</link>
@@ -140,13 +147,6 @@
    <guid isPermaLink="true">https://xn--o39ayyc6kl44b.kr/sermons.html?date=20260802</guid>
    <pubDate>Sun, 02 Aug 2026 11:00:00 +0900</pubDate>
    <description>장년주일학교강의7주일. 「사랑만 있다면 아버지가 아니며 매만 있어도 아버지가 아닙니다 아버지라면 사랑과 매를 모두 가지고 계시다라는 걸 우리는 압니다」 예배 영상: 오전예배, 오후예배, 주일학교예배.</description>
-  </item>
-  <item>
-   <title>가덕교회 2026년 7월 26일 주일 설교 · 신28:58~68</title>
-   <link>https://xn--o39ayyc6kl44b.kr/sermons.html?date=20260726</link>
-   <guid isPermaLink="true">https://xn--o39ayyc6kl44b.kr/sermons.html?date=20260726</guid>
-   <pubDate>Sun, 26 Jul 2026 11:00:00 +0900</pubDate>
-   <description>7월 온세대예배주일. 「주님은 우리에게 일방적인 사랑과 은혜를 공급하시고 우리는 세상에 사랑과 은혜를 일방적으로 공급하여야합니다」 예배 영상: 오전예배, 오후예배.</description>
   </item>
  </channel>
 </rss>

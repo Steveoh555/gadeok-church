@@ -10435,6 +10435,27 @@ window.SITE_DATA = {
  ],
  "videos": [
   {
+   "id": "yPhoGNwTHNU",
+   "title": "가덕교회 오전예배 26.12.13",
+   "date": "20261213",
+   "kind": "오전예배",
+   "views": ""
+  },
+  {
+   "id": "Y3VyhAq0uFA",
+   "title": "가덕교회 오후예배 26.12.13",
+   "date": "20261213",
+   "kind": "오후예배",
+   "views": ""
+  },
+  {
+   "id": "9jUtS2UDEpg",
+   "title": "가덕교회 주일학교예배 26.12.13",
+   "date": "20261213",
+   "kind": "주일학교예배",
+   "views": ""
+  },
+  {
    "id": "pNZcx8h218U",
    "title": "가덕교회 오후예배 26.12.06",
    "date": "20261206",
