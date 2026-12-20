@@ -7,7 +7,14 @@
   <atom:link href="https://xn--o39ayyc6kl44b.kr/rss.xml" rel="self" type="application/rss+xml"/>
   <description>1905년 부산 가덕도에 세워진 가덕교회의 주일 설교 영상과 말씀입니다.</description>
   <language>ko</language>
-  <lastBuildDate>Sun, 13 Dec 2026 11:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 11:00:00 +0900</lastBuildDate>
+  <item>
+   <title>가덕교회 2026년 12월 20일 주일 설교 · 빌립보서1:1~7</title>
+   <link>https://xn--o39ayyc6kl44b.kr/sermons.html?date=20261220</link>
+   <guid isPermaLink="true">https://xn--o39ayyc6kl44b.kr/sermons.html?date=20261220</guid>
+   <pubDate>Sun, 20 Dec 2026 11:00:00 +0900</pubDate>
+   <description>2026년교육기관진급수료예배주일. 「은혜와 평강의 씨앗을 심어 감사와 기쁨을 거두는 농사가 바로 복음농사입니다」 예배 영상: 오전예배, 오후예배, 주일학교예배.</description>
+  </item>
   <item>
    <title>가덕교회 2026년 12월 13일 주일 설교 · 에베소서6:19~24</title>
    <link>https://xn--o39ayyc6kl44b.kr/sermons.html?date=20261213</link>
@@ -140,13 +147,6 @@
    <guid isPermaLink="true">https://xn--o39ayyc6kl44b.kr/sermons.html?date=20260809</guid>
    <pubDate>Sun, 09 Aug 2026 11:00:00 +0900</pubDate>
    <description>장년주일학교강의8주일. 「오늘도 말씀을 주십니다 이 말씀이 생각나고 기억나고 입으로 말할수 있으면 기적을 만들어낼수 있습니다」 예배 영상: 오전예배, 오후예배, 주일학교예배.</description>
-  </item>
-  <item>
-   <title>가덕교회 2026년 8월 2일 주일 설교 · 신29:22~29</title>
-   <link>https://xn--o39ayyc6kl44b.kr/sermons.html?date=20260802</link>
-   <guid isPermaLink="true">https://xn--o39ayyc6kl44b.kr/sermons.html?date=20260802</guid>
-   <pubDate>Sun, 02 Aug 2026 11:00:00 +0900</pubDate>
-   <description>장년주일학교강의7주일. 「사랑만 있다면 아버지가 아니며 매만 있어도 아버지가 아닙니다 아버지라면 사랑과 매를 모두 가지고 계시다라는 걸 우리는 압니다」 예배 영상: 오전예배, 오후예배, 주일학교예배.</description>
   </item>
  </channel>
 </rss>
