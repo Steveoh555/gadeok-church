@@ -10671,6 +10671,15 @@ window.SITE_DATA = {
     ]
    },
    "studyImage": "assets/study/20261220.webp"
+  },
+  {
+   "date": "20261225",
+   "week": 51,
+   "special": true,
+   "pages": [
+    "assets/bulletins/20261225/p1.webp"
+   ],
+   "pdf": "assets/bulletins/20261225/bulletin.pdf"
   }
  ],
  "videos": [
