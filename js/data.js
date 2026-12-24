@@ -10684,6 +10684,13 @@ window.SITE_DATA = {
  ],
  "videos": [
   {
+   "id": "rKbR6_fjXbk",
+   "title": "가덕교회 성탄축제 26.12.23",
+   "date": "20261223",
+   "kind": "기타",
+   "views": ""
+  },
+  {
    "id": "u6reDMUeaSo",
    "title": "가덕교회 주일학교예배 26.12.20",
    "date": "20261220",
