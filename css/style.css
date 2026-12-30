@@ -176,6 +176,19 @@ button { font-family: inherit; cursor: pointer; }
 .mosaic-svg-holder svg { display: block; width: 100%; min-width: 560px; height: auto; }
 .mosaic-tile { cursor: pointer; }
 .mosaic-tile.empty { cursor: default; }
+/* 완성된 해: 조각이 차례로 걷히고 그림만 남는다. 마우스를 올리거나 고른 조각은 다시 보인다 */
+.mosaic-svg-holder.done { border-radius: 14px; }
+.mosaic-svg-holder.done svg { min-width: 0; }
+.mosaic-svg-holder.done.pieces svg { min-width: 820px; }  /* 좁은 화면에서는 옆으로 밀어 본다 */
+.mosaic-svg-holder.done .mosaic-tile { transition: opacity 0.6s ease calc(var(--i) * 45ms); }
+.mosaic-svg-holder.art .mosaic-tile { opacity: 0; }
+.mosaic-svg-holder.art .mosaic-tile:not(.empty):hover,
+.mosaic-svg-holder.art .mosaic-tile.on { opacity: 1; transition: opacity 0.15s; }
+.mosaic-toggle { margin-top: 14px; }
+.mosaic-story { margin-top: 18px; }
+.mosaic-story h3 { font-size: var(--fs-h3); font-weight: var(--fw-h3); color: var(--peri-deep); margin-bottom: 6px; }
+.mosaic-story p { font-size: var(--fs-body); }
+@media (prefers-reduced-motion: reduce) { .mosaic-svg-holder.done .mosaic-tile { transition: none; } }
 .mosaic-bar {
   margin-top: 14px; height: 6px; border-radius: 999px; background: var(--peri-soft); overflow: hidden;
 }

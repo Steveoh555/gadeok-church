@@ -125,17 +125,34 @@
   }
 
   /* ── 52주 말씀 모자이크 ── */
-  var TILE_W = 100, TILE_H = 106, COLS = 13, ROWS = 4;
+  var TILE_W = 100, COLS = 13, ROWS = 4;
+  /* 한 해가 끝나면(52주차 주보가 올라오면) 드러나는 완성 그림. 연도별로 하나씩 더한다.
+     그림이 없는 해는 아래 기본 배경(언덕과 해)을 그대로 쓴다. */
+  var MOSAIC_ART = {
+    "2026": {
+      src: "assets/mosaic/2026.webp", tileH: 140,
+      alt: "광야에서 말씀을 새긴 돌을 지나, 무너진 담 사이 십자가의 빛으로 함께 걸어가 씨를 뿌리고 거두며 가덕교회에 이르는 온 세대의 그림",
+      desc: "쉰두 번의 주일이 모여 한 장의 그림이 되었습니다. 그림 위를 누르면 그 주의 말씀을 다시 만나보실 수 있습니다."
+    }
+  };
+  function mosaicArt() { return MOSAIC_ART[String(CFG.year)] || null; }
+  /* 52주차까지 오면 완성이다. 주보를 내지 않은 주일이 있어도 예배는 드렸으므로 그림은 온전히 드러난다. */
+  function mosaicDone() {
+    return !!mosaicArt() && sundayWeeks().some(function (w) { return w.week === 52; });
+  }
   function buildMosaic(container, detailBox) {
     var NS = "http://www.w3.org/2000/svg";
+    var art = mosaicArt(), done = mosaicDone();
+    var TILE_H = art ? art.tileH : 106;
     var W = COLS * TILE_W, H = ROWS * TILE_H;
     var svg = document.createElementNS(NS, "svg");
     svg.setAttribute("viewBox", "0 0 " + W + " " + H);
     svg.setAttribute("role", "img");
-    svg.setAttribute("aria-label", "2026년 52주 말씀 여정 모자이크");
+    svg.setAttribute("aria-label", done ? art.alt : (CFG.year || "") + "년 52주 말씀 여정 모자이크");
 
     /* 아트워크: 광야에서 은혜의 빛으로 향하는 여정 (연중 채워짐) */
-    svg.innerHTML =
+    if (art) svg.innerHTML = '<image href="' + art.src + '" x="0" y="0" width="' + W + '" height="' + H + '" preserveAspectRatio="xMidYMid slice"/>';
+    else svg.innerHTML =
       '<defs>' +
       '<linearGradient id="mzSky" x1="0" y1="0" x2="1" y2="1">' +
       '<stop offset="0" stop-color="#e9eaf8"/><stop offset="0.55" stop-color="#d9dcf2"/><stop offset="1" stop-color="#f2ead8"/>' +
@@ -166,8 +183,9 @@
     var selected = null;
     function selectWeek(w, tile) {
       if (!detailBox) return;
-      if (selected) selected.setAttribute("stroke-width", "1");
+      if (selected) { selected.setAttribute("stroke-width", "1"); selected.parentNode.classList.remove("on"); }
       selected = tile;
+      tile.parentNode.classList.add("on");
       tile.setAttribute("stroke-width", "3");
       renderDetail(detailBox, w);
       detailBox.classList.add("show");
@@ -177,6 +195,7 @@
       var c = (n - 1) % COLS, r = Math.floor((n - 1) / COLS);
       var x = c * TILE_W + 3, y = r * TILE_H + 3, w = TILE_W - 6, h = TILE_H - 6;
       var g = document.createElementNS(NS, "g");
+      g.style.setProperty("--i", n - 1);
       var week = byWeekNo[n];
       var rect = document.createElementNS(NS, "rect");
       rect.setAttribute("x", x); rect.setAttribute("y", y);
@@ -220,26 +239,51 @@
         })(week, rect);
       } else {
         g.setAttribute("class", "mosaic-tile empty");
-        rect.setAttribute("fill", "rgba(244,245,251,0.94)");
-        rect.setAttribute("stroke", "#d8daea");
+        rect.setAttribute("fill", done ? "rgba(44,46,88,0.16)" : "rgba(244,245,251,0.94)");
+        rect.setAttribute("stroke", done ? "#ffffff" : "#d8daea");
         rect.setAttribute("stroke-width", "1");
         var t = document.createElementNS(NS, "text");
         t.setAttribute("x", x + w / 2); t.setAttribute("y", y + h / 2 + 5);
         t.setAttribute("text-anchor", "middle");
-        t.setAttribute("fill", "#b4b6cf");
+        t.setAttribute("fill", done ? "#ffffff" : "#b4b6cf");
         t.setAttribute("font-size", "15");
         t.setAttribute("font-weight", "600");
         t.textContent = n;
-        title.textContent = n + "/52주 · " + fmtDate(dateOfWeekNo(n)) + " (아직 채워지지 않음)";
+        title.textContent = n + "/52주 · " + fmtDate(dateOfWeekNo(n)) + (done ? "" : " (아직 채워지지 않음)");
         g.appendChild(rect); g.appendChild(t); g.appendChild(title);
       }
       tilesG.appendChild(g);
     }
     container.appendChild(svg);
+    if (done) revealMosaic(container, svg);
 
     /* 최근 주 자동 선택 */
     var lw = latestWeek();
     if (lw && detailBox) renderDetail(detailBox, lw), detailBox.classList.add("show");
+  }
+
+  /* 완성된 해: 조각이 1주부터 차례로 걷히며 그림이 드러나고, 단추로 조각 보기와 오간다 */
+  function revealMosaic(container, svg) {
+    container.classList.add("done");
+    var btn = el("button", "btn small ghost mosaic-toggle");
+    btn.type = "button";
+    function set(on) {
+      container.classList.toggle("art", on);
+      btn.textContent = on ? "주별 조각 보기" : "완성 그림 보기";
+    }
+    set(false);
+    btn.addEventListener("click", function () {
+      set(!container.classList.contains("art"));
+      container.classList.toggle("pieces", !container.classList.contains("art"));
+    });
+    container.parentNode.insertBefore(btn, container.nextSibling);
+    if (!("IntersectionObserver" in window)) { set(true); return; }
+    var io = new IntersectionObserver(function (es) {
+      if (!es.some(function (e) { return e.isIntersecting; })) return;
+      io.disconnect();
+      setTimeout(function () { set(true); }, 700);
+    }, { threshold: 0.6 });
+    io.observe(svg);
   }
 
   function renderDetail(box, w) {
@@ -286,9 +330,12 @@
     var holder = $("#mosaicHolder");
     if (holder) {
       buildMosaic(holder, $("#weekDetail"));
-      var filled = sundayWeeks().length;
+      var done = mosaicDone();
+      var filled = done ? 52 : sundayWeeks().length;
       var pr = $("#mosaicProgress");
-      if (pr) pr.textContent = filled + " / 52주";
+      if (pr) pr.textContent = done ? "52주 완성" : filled + " / 52주";
+      if (done && $(".mosaic-desc")) $(".mosaic-desc").textContent = mosaicArt().desc;
+      if (done && $("#mosaicStory")) $("#mosaicStory").hidden = false;
       var bar = $("#mosaicBar i");
       if (bar) bar.style.width = Math.round(filled / 52 * 100) + "%";
     }
