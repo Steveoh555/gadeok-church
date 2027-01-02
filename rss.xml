@@ -7,7 +7,14 @@
   <atom:link href="https://xn--o39ayyc6kl44b.kr/rss.xml" rel="self" type="application/rss+xml"/>
   <description>1905년 부산 가덕도에 세워진 가덕교회의 주일 설교 영상과 말씀입니다.</description>
   <language>ko</language>
-  <lastBuildDate>Sun, 27 Dec 2026 11:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 11:00:00 +0900</lastBuildDate>
+  <item>
+   <title>가덕교회 2026년 12월 31일 송구영신예배</title>
+   <link>https://xn--o39ayyc6kl44b.kr/sermons.html?date=20261231</link>
+   <guid isPermaLink="true">https://xn--o39ayyc6kl44b.kr/sermons.html?date=20261231</guid>
+   <pubDate>Thu, 31 Dec 2026 11:00:00 +0900</pubDate>
+   <description>예배 영상: 기타.</description>
+  </item>
   <item>
    <title>가덕교회 2026년 12월 27일 주일 설교 · 빌립보서1:12~21</title>
    <link>https://xn--o39ayyc6kl44b.kr/sermons.html?date=20261227</link>
@@ -140,13 +147,6 @@
    <guid isPermaLink="true">https://xn--o39ayyc6kl44b.kr/sermons.html?date=20260906</guid>
    <pubDate>Sun, 06 Sep 2026 11:00:00 +0900</pubDate>
    <description>장년주일학교강의11주일. 「말로 전한 말씀이 아니라 마음으로 전한 말씀이 생명이 됩니다」 예배 영상: 오전예배, 오후예배, 주일학교예배.</description>
-  </item>
-  <item>
-   <title>가덕교회 2026년 8월 30일 주일 설교 · 신31:24~29</title>
-   <link>https://xn--o39ayyc6kl44b.kr/sermons.html?date=20260830</link>
-   <guid isPermaLink="true">https://xn--o39ayyc6kl44b.kr/sermons.html?date=20260830</guid>
-   <pubDate>Sun, 30 Aug 2026 11:00:00 +0900</pubDate>
-   <description>교육기관여름사역보고주일. 「말씀떠난것과 악을 행한것과 내 생각따라가는게 같다는걸 아셔야 합니다그 결과는 재앙입니다」 예배 영상: 오전예배, 오후예배.</description>
   </item>
  </channel>
 </rss>
