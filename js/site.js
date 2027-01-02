@@ -1287,6 +1287,11 @@
     $all(".gnb a").forEach(function (a) {
       if (a.getAttribute("data-nav") === (NAV_OF[page] || page)) a.classList.add("on");
     });
+    /* 휴대폰 메뉴 단추 */
+    var mb = $(".menu-btn"), nav = $("#gnb");
+    if (mb && nav) mb.addEventListener("click", function () {
+      var o = nav.classList.toggle("open"); mb.setAttribute("aria-expanded", o); mb.textContent = o ? "닫기" : "메뉴";
+    });
     /* 푸터 공통 */
     $all("[data-cfg]").forEach(function (e) {
       var key = e.getAttribute("data-cfg");

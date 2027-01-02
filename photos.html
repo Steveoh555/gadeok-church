@@ -7,7 +7,7 @@
 <title>사진첩 | 가덕교회</title>
 <meta name="description" content="가덕교회의 행사와 예배, 교제의 순간을 사진으로 모았습니다.">
 <link rel="canonical" href="https://xn--o39ayyc6kl44b.kr/photos.html">
-<meta name="theme-color" content="#3c3e78">
+<meta name="theme-color" content="#0f3d50">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="가덕교회">
 <meta property="og:locale" content="ko_KR">
@@ -17,29 +17,25 @@
 <meta property="og:image" content="https://xn--o39ayyc6kl44b.kr/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="가덕교회 · 은혜를 기억함으로 광야같은 세상을 이기는 교회">
+<meta property="og:image:alt" content="가덕교회 · 하나됨을 지키는 것이 우리의 일이라는 것을 아는 교회">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="icon" href="assets/favicon.png">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=2027">
 </head>
 <body data-page="photos">
 
-<header class="site-header">
+<header class="site-top">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="133" height="104"><span class="bt"><strong>가덕교회</strong><small>since 1905</small></span></a>
-    <nav class="gnb">
-      <a href="index.html" data-nav="home">홈</a>
+    <a class="logo" href="index.html"><img src="assets/logo-teal.png" alt="가덕교회" width="1227" height="599"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="gnb">메뉴</button>
+    <nav id="gnb" class="nav gnb" aria-label="주메뉴">
       <a href="sermons.html" data-nav="sermons">설교방송</a>
       <a href="bulletins.html" data-nav="bulletins">주보</a>
       <a href="study.html" data-nav="study">성경공부</a>
-      <div class="gnb-dd">
-        <a href="youth.html" data-nav="nextgen" aria-haspopup="true">다음세대</a>
-        <div class="dd">
-          <a href="kids.html">유초등부</a>
-          <a href="youth.html">중고등부</a>
-          <a href="young.html">청년대학부</a>
-        </div>
+      <div class="dd-wrap">
+        <a href="youth.html" data-nav="nextgen">다음세대</a>
+        <div class="dd"><a href="kids.html">유초등부</a><a href="youth.html">중고등부</a><a href="young.html">청년대학부</a></div>
       </div>
       <a href="photos.html" data-nav="photos">사진첩</a>
       <a href="about.html" data-nav="about">교회소개</a>
@@ -48,70 +44,30 @@
 </header>
 
 <main>
-  <section class="section" style="margin-top:36px">
+  <section class="page-head">
     <div class="wrap">
-      <h2 id="photoTitle">사진첩</h2>
+      <h1 id="photoTitle">사진첩</h1>
       <p class="sub" id="photoSub">가덕교회의 기쁜 날들을 사진으로 모았습니다. 행사를 누르면 사진과 이야기를 볼 수 있습니다.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
       <div class="filter-row" id="photoFilter" hidden></div>
       <div id="photoView"></div>
     </div>
   </section>
 </main>
 
-<footer class="site-footer">
+<footer class="site-foot">
   <div class="wrap">
-    <div class="foot-brand">
-      <img src="assets/logo.png" alt="" width="133" height="104">
-      <div>
-        <strong>가덕교회</strong>
-        <p>은혜를 기억함으로 광야같은 세상을 이기는 교회</p>
-      </div>
-    </div>
-    <div class="foot-cols">
-      <div class="foot-col">
-        <h3>예배 안내</h3>
-        <ul>
-          <li><span>주일 오전예배</span><b>오전 10:50</b></li>
-          <li><span>주일 오후예배</span><b>오후 2:00</b></li>
-          <li><span>수요기도회</span><b>오후 7:00</b></li>
-          <li><span>새벽기도회</span><b>오전 5:30</b></li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <h3>교회 안내</h3>
-        <ul>
-          <li>부산광역시 강서구 동선길 234</li>
-          <li>담임목사 이성수</li>
-          <li>1905년 설립 · 설립 121년</li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <h3>바로가기</h3>
-        <ul>
-          <li><a href="sermons.html">설교방송</a></li>
-          <li><a href="bulletins.html">주보</a></li>
-          <li><a href="study.html">성경공부</a></li>
-          <li><a href="youth.html">다음세대</a></li>
-          <li><a href="photos.html">사진첩</a></li>
-          <li><a href="about.html">교회소개</a></li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <h3>온라인</h3>
-        <ul>
-          <li><a href="https://www.youtube.com/@gadeokchurch6932/streams" target="_blank" rel="noopener">유튜브 채널</a></li>
-          <li><a href="http://cafe.naver.com/kadukchurch" target="_blank" rel="noopener">네이버 카페</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="foot-bottom">
-      <span>&copy; 2026 가덕교회 Kaduk Church. All rights reserved.</span>
-      <span>우리가 가족이라고 고백하는 가덕교회</span>
-    </div>
+    <div><b class="nm">가덕교회</b><p>하나됨을 지키는 것이 우리의 일이라는 것을 아는 교회</p><p>부산광역시 강서구 동선길 234<br>담임목사 이성수 · 1905년 설립</p></div>
+    <nav aria-label="바로가기"><a href="sermons.html">설교방송</a><a href="bulletins.html">주보</a><a href="study.html">성경공부</a><a href="youth.html">다음세대</a><a href="photos.html">사진첩</a><a href="about.html">교회소개</a></nav>
+    <nav aria-label="온라인"><a href="https://www.youtube.com/@gadeokchurch6932/streams" target="_blank" rel="noopener">유튜브 채널</a><a href="http://cafe.naver.com/kadukchurch" target="_blank" rel="noopener">네이버 카페</a></nav>
+    <p class="cp">&copy; 2027 가덕교회 Gadeok Church · 우리가 가족이라고 고백하는 가덕교회</p>
   </div>
 </footer>
 
 <script src="js/data.js"></script>
-<script src="js/site.js"></script>
+<script src="js/site.js?v=2027"></script>
 </body>
 </html>

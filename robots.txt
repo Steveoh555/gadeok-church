@@ -19,6 +19,8 @@ Allow: /assets/youth/
 Allow: /css/
 Allow: /js/
 Allow: /assets/logo.png
+Allow: /assets/logo-teal.png
+Allow: /assets/home/
 Allow: /assets/favicon.png
 Allow: /assets/og-image.png
 Allow: /sitemap.xml
